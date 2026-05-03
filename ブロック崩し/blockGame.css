@@ -1,0 +1,99 @@
+body{
+    margin: 0%;
+    height: 100vh;
+    width: 100vw;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+#myCanvas {
+    z-index: 1;
+    background-color: black;
+}
+
+#menuScreen,#settingScreen,#languageScreen{
+    z-index: 2;
+    height: 100vh;
+    width: 100vw;
+
+    position: absolute;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: white;
+}
+#gameClearScreen,#gameOverScreen{
+    z-index: 2;
+    height: 100vh;
+    width: 100vw;
+
+    position: absolute;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+}
+#countdownScreen{
+    z-index: 2;
+    height: 100vh;
+    width: 100vw;
+
+    position: absolute;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#gameName,#settingText,#languageText{
+    height: 20vh;
+    width: 50vw;
+    margin-top: 10vh;
+    margin-bottom: 15vh;
+    font-size: 7vw;
+
+    display: grid;
+    place-items: center;
+
+    color: black;
+}
+#gameClearText,#gameOverText{
+    height: 20vh;
+    width: 50vw;
+    margin-top: 10vh;
+    margin-bottom: 15vh;
+    font-size: 7vw;
+
+    display: grid;
+    place-items: center;
+
+    color: red;
+}
+#countdownText{
+    height: 20vw;
+    width: 20vw;
+    font-size: 10vw;
+
+    display: grid;
+    place-items: center;
+
+    color: yellow;
+}
+
+.button {
+    height: 10vh;
+    width: 28vw;
+    font-size: 3vw;
+    margin: 1vh;
+
+    color: black;
+    background-color: bisque;
+    border: 1px solid black;
+    border-radius: 1vh;
+    box-sizing: border-box;
+}
+#continueButton {
+    display: none;
+}
