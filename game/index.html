@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>ブロック崩し</title>
+        <link rel="icon" href="blockIcon.gif">
+        <link rel="stylesheet" href="blockGame.css" defer>
+        <script src="blockGame.js" defer></script>
+    </head>
+
+    <body>
+        <canvas id="myCanvas" width="800" height="500"></canvas>
+        <div id="countdownScreen">
+                <div id="countdownText"></div>
+        </div>
+        <div id="menuScreen">
+            <h1 id="gameName">ブロック崩し</h1>
+            <button id="startButton" class="button">スタート</button>
+            <button id="continueButton" class="button">続きから</button>
+            <button id="settingButton" class="button">設定</button>
+        </div>
+        <div id="gameOverScreen">
+            <h1 id="gameOverText">ゲームオーバー</h1>
+            <button class="backToMenuButton button">メニューに戻る</button>
+        </div>
+        <div id="gameClearScreen">
+            <h1 id="gameClearText">ゲームクリア</h1>
+            <button class="backToMenuButton button">メニューに戻る</button>
+        </div>
+        <div id="settingScreen">
+            <h1 id="settingText">設定</h1>
+            <button id="languageButton" class="button">言語</button>
+            <button class="backToMenuButton button">メニューに戻る</button>
+        </div>
+        <div id="languageScreen">
+            <h1 id="languageText">言語</h1>
+            <button id="japaneseButton" class="languageSelect button">日本語</button>
+            <button id="englishButton" class="languageSelect button">英語</button>
+            <button id="backToSettingButton" class="button">設定に戻る</button>
+        </div>
+    </body>
+</html>
